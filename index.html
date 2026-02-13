@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <link rel="icon" type="image/x-icon" href="./icons/facv-ico.svg" />
+    <link rel="stylesheet" href="/css/main.css" />
+  </head>
+  <body>
+    <div class="navbar-container"></div>
+    <div class="overlay-lang"></div>
+    <div class="loader-box">
+      <div class="center-ld-box">
+        <video src="/images/loader-v2.mp4" autoplay muted></video>
+        <div class="circle-progress">
+          <svg viewBox="0 0 120 120">
+            <circle class="base" cx="60" cy="60" r="50"></circle>
+
+            <circle class="spinner" cx="60" cy="60" r="50"></circle>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <section class="home" id="home">
+      <div class="bkground-video">
+        <img src="/images/background.png" muted autoplay loop>/>
+      </div>
+      <div id="margin-area">
+        <div class="wrapper-title-home">
+          <div class="flex">
+            <div class="wrapper-chip">
+              <div class="chip">
+                <h3>Tier-1</h3>
+              </div>
+              <p id="chip-home" translate-text></p>
+            </div>
+          </div>
+          <h1 id="title-home" translate-text shine-metal></h1>
+        </div>
+        <div class="wrapper-desc-home">
+          <p id="description-home" translate-text></p>
+        </div>
+
+        <div class="wrapper-btns">
+          <button
+            id="home-btn"
+            class="global-btn"
+            translate-text
+            data-route=".products-description"
+            data-auto-scroll="true"
+          ></button>
+          <button
+            id="outline-home-btn"
+            class="btn-black"
+            translate-text
+            data-route=".events-news"
+            data-auto-scroll="true"
+          ></button>
+        </div>
+      </div>
+      <div class="layout-mouser">
+        <div class="anim-mouse" id="mouseScroll">
+          <div class="mouser-int"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trusted-companies" id="trusted-companies">
+      <div class="wrapper-companies-trusted">
+        <div class="effect-bg"></div>
+        <h2 id="title-featured-services" translate-text></h2>
+
+        <div class="data-companies-trusted">
+          <div id="data">
+            <p id="feat1" translate-text></p>
+          </div>
+          <button
+            id="btn-new-client"
+            class="global-btn"
+            translate-text
+            data-open-dialog="true"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-description">
+      <div class="w100">
+        <div class="chip">
+          <h3 id="chip-products" translate-text></h3>
+        </div>
+      </div>
+      <h1 id="title-product" translate-text></h1>
+      <p id="desc-product" translate-text></p>
+      <div class="wrapper-card-products">
+        <div data-expandable="true" id="voice-features" class="card-message">
+          <h1 id="head-title"></h1>
+          <span
+            class="vertical-text"
+            id="change-text-voice"
+            translate-text
+          ></span>
+          <div class="align-bottom">
+            <div class="number-data">
+              <div id="number" class="counter"></div>
+              <h2 class="vertical-text" id="number-callers" translate-text></h2>
+            </div>
+
+            <h3 id="desc-card-voice" translate-text></h3>
+          </div>
+        </div>
+        <div data-expandable="true" id="sms-features" class="card-voice">
+          <span
+            id="change-text-sms"
+            translate-text
+            class="vertical-text"
+          ></span>
+          <div class="align-bottom">
+            <h3 id="desc-card-sms" translate-text></h3>
+          </div>
+        </div>
+      </div>
+      <div class="features-product">
+        <div class="feature">
+          <!-- <img id="ready-charge" src="/images/server.png" alt="feature1" /> -->
+          <h1 id="demo1" translate-text></h1>
+          <p id="demo-desc1" translate-text></p>
+        </div>
+        <div class="feature">
+          <!-- <img id="ready-charge" src="/images/server.png" alt="feature1" /> -->
+          <h1 id="demo2" translate-text></h1>
+          <p id="demo-desc2" translate-text></p>
+        </div>
+        <div class="feature">
+          <!-- <img id="ready-charge" src="/images/server.png" alt="feature1" /> -->
+          <h1 id="demo3" translate-text></h1>
+          <p id="demo-desc3" translate-text></p>
+        </div>
+      </div>
+      <div class="know-u-product">
+        <div class="info-voice">
+          <h1 id="title-voice" translate-text></h1>
+          <p id="desc-voice" translate-text></p>
+        </div>
+        <div class="scroll-wrapper">
+          <div class="fade-top"></div>
+          <div class="scroll-container" id="scrollContainer">
+            <div class="masonry" id="masonry"></div>
+          </div>
+          <div class="fade-bottom"></div>
+        </div>
+      </div>
+      <div id="carousel"></div>
+      <div class="description-message-container">
+        <div class="tile-wrapper">
+          <div class="info-voice">
+            <h1 id="sms-title" translate-text></h1>
+            <p id="sms-desc" translate-text></p>
+          </div>
+        </div>
+        <div class="absolute-container">
+          <div class="wrapper-cards-mov" id="cardsWrapper">
+            <div id="sms-cd-1" class="card-mov-right" data-expandable="true">
+              <div class="info">
+                <h2 id="sms-cd-1" translate-text></h2>
+              </div>
+            </div>
+            <div id="sms-cd-2" class="card-mov-right" data-expandable="true">
+              <div class="info">
+                <h2 id="sms-cd-2" translate-text></h2>
+              </div>
+            </div>
+            <div id="sms-cd-3" class="card-mov-right" data-expandable="true">
+              <div class="info">
+                <h2 id="sms-cd-3" translate-text></h2>
+              </div>
+            </div>
+            <div id="sms-cd-4" class="card-mov-right" data-expandable="true">
+              <div class="info">
+                <h2 id="sms-cd-4" translate-text></h2>
+              </div>
+            </div>
+            <div id="sms-cd-5" class="card-mov-right" data-expandable="true">
+              <div class="info">
+                <h2 id="sms-cd-5" translate-text></h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="events-news">
+      <div class="flex">
+        <div id="chip-event" translate-text class="chip"></div>
+      </div>
+      <h1 id="title-event" translate-text></h1>
+      <p id="desc-event" translate-text></p>
+
+      <div class="vr-carousel">
+        <div class="carousel">
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+        </div>
+      </div>
+    </section>
+    <section class="about-us">
+      <div class="container-about-us">
+        <div class="about-left">
+          <h2 id="subtitle-map" translate-text></h2>
+          <h1 id="title-map" translate-text></h1>
+        </div>
+      </div>
+      <div class="wrapper-map">
+        <div class="container-map">
+          <div class="info-wrap-map">
+            <div class="wrap-map">
+              <h2 id="map-title" translate-text></h2>
+              <p id="map-sub" translate-text></p>
+            </div>
+            <!--             <div class="wrapper-btn-map">
+              <button><img src="/icons/arrow-bk.svg" alt="arrow-bk" /></button>
+              <button>
+                <img src="/icons/arrow-next.svg" alt="arrow-next" />
+              </button>
+            </div> -->
+          </div>
+          <div
+            class="map-container"
+            style="position: relative; width: 800px; height: 500px"
+          ></div>
+        </div>
+      </div>
+    </section>
+    <section class="support-demo">
+      <h1
+        id="title-support"
+        class="title-support"
+        translate-text
+        shine-metal
+      ></h1>
+      <p id="subt-support" translate-text></p>
+      <div class="fade-bottom"></div>
+    </section>
+    <footer>
+      <div class="icons">
+        <span id="join-us" translate-text></span>
+        <a
+          href="https://www.linkedin.com/company/alkaip-telecom-llc/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            id="ready-charge"
+            src="./icons/linked-logo.svg"
+            alt="linkedin_alkaip"
+          />
+        </a>
+      </div>
+      <div class="other-info">
+        <p id="other-info" translate-text></p></br>
+        <p id="send-footer" translate-text></p>
+      </div>
+      <div class="container-bottom-footer">
+        <p id="reserved" translate-text></p>
+        <div class="dropdown">
+          <div class="drop">
+            <div class="flex">
+              <img
+                id="ready-charge"
+                class="outline"
+                src="/icons/lang-icof2.svg"
+                alt="lang"
+              />
+              <p class="select-lang" translate-text></p>
+              <img
+                id="flex-arrow"
+                class="rot"
+                src="/icons/arrow_down.svg"
+                alt="down"
+              />
+            </div>
+            <div class="window">
+              <div class="item-drop" onclick="clicktranslatePage('EN')">
+                <p>English (EN)</p>
+              </div>
+              <div class="item-drop">
+                <p onclick="clicktranslatePage('ES')">Español (ES)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/js/main.js"></script>
+
+    <script>
+      async function loadNavbar() {
+        try {
+          const res = await fetch("/pages/components/nav.html");
+          const html = await res.text();
+
+          const parser = new DOMParser();
+          const doc = parser.parseFromString(html, "text/html");
+          const template = doc.getElementById("navbar-template");
+
+          const clone = template.content.cloneNode(true);
+          document.querySelector(".navbar-container").appendChild(clone);
+
+          await new Promise((resolve) => setTimeout(resolve, 0));
+
+          window.currentLang = window.currentLang || "EN";
+          if (typeof window.translatePage === "function") {
+            window.translatePage(window.currentLang);
+          }
+
+          if (typeof window.setupDropdowns === "function") {
+            window.setupDropdowns();
+          }
+        } catch (err) {
+          console.error("Error cargando navbar:", err);
+        }
+      }
+
+      loadNavbar();
+    </script>
+  </body>
+</html>

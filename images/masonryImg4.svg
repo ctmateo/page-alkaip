@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 617.87 572.05">
+  <defs>
+    <linearGradient id="d" data-name="Degradado sin nombre 8726" x1="0" y1="293.13" x2="232.46" y2="293.13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset=".16" stop-color="#060606" stop-opacity=".02"/>
+      <stop offset=".32" stop-color="#1b1b1b" stop-opacity=".06"/>
+      <stop offset=".48" stop-color="#3d3d3d" stop-opacity=".15"/>
+      <stop offset=".65" stop-color="#6e6e6e" stop-opacity=".26"/>
+      <stop offset=".82" stop-color="#acacac" stop-opacity=".4"/>
+      <stop offset=".98" stop-color="#f6f6f6" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="e" data-name="Degradado sin nombre 8732" x1="385.45" y1="293.16" x2="617.87" y2="293.16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset=".14" stop-color="silver" stop-opacity=".45"/>
+      <stop offset=".33" stop-color="#7c7c7c" stop-opacity=".29"/>
+      <stop offset=".51" stop-color="#464646" stop-opacity=".16"/>
+      <stop offset=".69" stop-color="#1f1f1f" stop-opacity=".07"/>
+      <stop offset=".85" stop-color="#080808" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="f" data-name="Degradado sin nombre 8731" x1="332.27" y1="630.06" x2="336.11" y2="124.95" gradientUnits="userSpaceOnUse">
+      <stop offset=".29" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g" data-name="Degradado sin nombre 8731" x1="256.92" y1="561.21" x2="259.8" y2="-32.56" xlink:href="#f"/>
+  </defs>
+  <g id="c" data-name="Capa 1">
+    <rect width="617.87" height="572.05" style="fill: #1c1c21;"/>
+    <polygon points="232.46 174.48 232.46 403.35 0 466.76 0 119.5 232.46 174.48" style="fill: url(#d);"/>
+    <polygon points="617.87 119.17 617.87 467.14 385.45 403.35 385.45 174.48 617.87 119.17" style="fill: url(#e);"/>
+    <polygon points="386.78 145.2 385.41 432.25 281.95 457.81 285.47 127.38 386.78 145.2" style="fill: url(#f); stroke: #fff; stroke-dasharray: 0 3; stroke-miterlimit: 10; stroke-width: .25px;"/>
+    <polygon points="281.95 457.47 232.47 430.18 232.47 149.35 285.47 127.38 281.95 457.47" style="fill: url(#g); stroke: #fff; stroke-dasharray: 0 3; stroke-miterlimit: 10; stroke-width: .25px;"/>
+  </g>
+</svg>

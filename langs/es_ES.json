@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "nav1": "Inicio",
+    "nav2": "Productos",
+    "nav3": "Beneficios",
+    "nav4": "Eventos y Noticias",
+    "nav5": "Ventajas",
+    "nav6": "Nosotros",
+    "contact-us-btn": "Contáctanos",
+    "world-btn": "Centro de recursos"
+  },
+  "drops": {
+    "drop-abt-us": "¿Por qué elegirnos?",
+    "drop-abt-mision": "Misión",
+    "drop-abt-strengths": "Nuestras fortalezas"
+  },
+  "langs": {
+    "en": "English",
+    "es": "Español"
+  },
+  "contact-us": {
+    "title-dialog": "Contáctanos",
+    "ind-email": "Correo",
+    "id-copied": "Copiado",
+    "id-or": "envíanos un correo electrónico",
+    "btn-copy": "Copiar al portapapeles",
+    "subt-dialog": "Resuelve tus dudas o programa una demostración personalizada para conocer cómo podemos ayudarte a alcanzar tus objetivos.",
+    "inpt1": "Correo electrónico*",
+    "inpt2": "Nombre*",
+    "area-inpt-msg": "Solicita información sobre precios, resuelve tus dudas o programa una demostración personalizada.*",
+    "sub-btn": "Enviar",
+    "ctc_bottom": "Dirección: 2200 N Commerce Pkwy. Suite 200. Weston, FL 33326, EE. UU. - Teléfono: +1 (954) 372-0969"
+  },
+  "home": {
+    "chip-home": "Conectividad en más de 120 países",
+    "title-home": "Conectividad Global de Voz y SMS: Simple, Confiable y Escalable",
+    "description-home": "Ofrecemos rutas directas con operadores, servicios de SMS a nivel empresarial y terminación de VoIP de alta calidad, todo respaldado por una infraestructura confiable que garantiza una comunicación fluida y segura para empresas de cualquier tamaño.",
+    "home-btn": "Conoce más",
+    "outline-home-btn": "Eventos y noticias"
+  },
+  "featured-services": {
+    "title-featured-services": "Impulsa tus comunicaciones globales con AlkaIP, la opción de confianza para operadores en todo el mundo",
+    "feat1": "Únete a nuestra red y mejora tu comunicación empresarial con SMS profesionales, VoIP de alta calidad y rutas directas con operadores globales.",
+    "btn-new-client": "Más información"
+  },
+  "product-demo": {
+    "chip-products": "Sobre Nuestros Productos",
+    "title-product": "Soluciones Integrales de Voz y Mensajería",
+    "desc-product": "Desde centros de llamadas hasta grandes operadores, AlkaIP ofrece herramientas flexibles y robustas para optimizar tu comunicación global.",
+    "change-text-voice": {
+      "1": "Calidad premium a través de rutas de primer nivel",
+      "2": "Enrutamiento CLI / TDM",
+      "3": "Troncales SIP",
+      "4": "Gestión de DID",
+      "5": "Analítica en tiempo real",
+      "6": "Terminación global para Call Centers"
+    },
+    "change-text-sms": {
+      "1": "Mensajería A2P / P2A / Bidireccional",
+      "2": "RCS, SS7, VOTP, Whatsapp, Telegram, Viber",
+      "3": "Cobertura global",
+      "4": "Enrutamiento inteligente",
+      "5": "Confirmaciones de entrega + analítica"
+    },
+    "number-callers": {
+      "1": "Cientos",
+      "2": "Miles",
+      "3": "Millones"
+    },
+    "desc-card-voice": "Minutos de llamadas de voz al año con rutas premium y calidad garantizada en cada comunicación.",
+    "desc-card-sms": "Escala tu negocio con SMS: velocidad, seguridad y cobertura global al alcance de tu marca.",
+    "demo1": "Red Global",
+    "demo2": "Facturación Transparente",
+    "demo3": "99.999% de Disponibilidad",
+    "demo4": "Infraestructura Escalable",
+    "demo-desc1": "Ofrecemos terminación de voz y SMS a cualquier destino, con rutas directas y precios competitivos.",
+    "demo-desc2": "Gestionamos grandes volúmenes de tráfico y notificaciones con facturación clara y sin cargos ocultos.",
+    "demo-desc3": "Conectividad confiable mediante protocolos SS7 y SMPP para máxima disponibilidad en tus comunicaciones.",
+    "demo-desc4": "Servicios diseñados para baja latencia, alta disponibilidad y estabilidad en entornos exigentes y escalables."
+  },
+  "slider-controls": {
+    "backBtn": "Volver atrás",
+    "manual": "Manual",
+    "next": "Siguiente artículo en",
+    "nxtBtn": "Siguiente",
+    "prevBtn": "Anterior"
+  },
+  "voice-section": {
+    "title-voice": "Descubre las soluciones de VOZ ilimitadas de AlkaIp Telecom",
+    "desc-voice": "Ofrecemos servicios de voz confiables y accesibles para empresas de todos los tamaños, desde call centers y operadores telefónicos hasta carriers internacionales.",
+    "scroller-cards-voice": {
+      "indicator-btn": "Seleccionar para expandir",
+      "titles": {
+        "1": "Calidad premium a través de rutas de primer nivel",
+        "2": "Enrutamiento CLI / TDM",
+        "3": "SIP Trunking",
+        "4": "Gestión de DID",
+        "5": "Analítica en tiempo real",
+        "6": "Terminación global para Call Centers"
+      },
+      "images": {
+        "img1": "/images/masonryImg1.svg",
+        "img2": "./images/masonryImg2.svg",
+        "img3": "./images/masonryImg2.1.svg",
+        "img4": "./images/masonryImg3.svg",
+        "img5": "./images/masonryImg5.svg",
+        "img6": "./images/masonryImg6.png"
+      },
+      "desc": {
+        "desc1": "Llega a cualquier destino del mundo con tarifas accesibles y una conexión confiable que garantiza calidad certificada en cada comunicación.",
+        "desc2": "Diseñado para manejar grandes volúmenes y picos de tráfico, ideal para contact centers, telemarketing o cualquier operación con alta demanda.",
+        "desc3": "Una red redundante y monitoreada que asegura calidad constante y evita interrupciones que afecten tu negocio.",
+        "desc4": "Gestiona tu saldo fácilmente con procesos de recarga instantáneos que evitan pausas en la comunicación.",
+        "desc5": "Obtén información valiosa al instante mediante analíticas en tiempo real para decisiones rápidas y precisas.",
+        "desc6": "Enruta llamadas de forma eficiente a destinos internacionales, reduciendo la latencia y manteniendo comunicación fluida con clientes globales."
+      }
+    }
+  },
+  "sms-section": {
+    "sms-title": "Mejora tu comunicación con SMS confiables y seguros",
+    "sms-desc": "Ideal para empresas que buscan velocidad, estabilidad y escalabilidad en sus comunicaciones.",
+    "cards": {
+      "sms-cd-1": "A2P / P2A / Mensajería bidireccional",
+      "sms-cd-2": "RCS, SS7, VOTP, Whatsapp, Telegram, Viber",
+      "sms-cd-3": "Cobertura global",
+      "sms-cd-4": "Enrutamiento inteligente",
+      "sms-cd-5": "Recibos de entrega + analíticas",
+      "images": {
+        "img1": "/images/rigth-mov1.svg",
+        "img2": "/images/rigth-mov2.svg",
+        "img3": "/images/right-mov3.png",
+        "img4": "/images/rigth-mov4.png",
+        "img5": "/images/rigth-mov5.svg"
+      }
+    }
+  },
+  "events-section": {
+    "chip-event": "Eventos y noticias",
+    "title-event": "AlkaIP presente en los principales eventos globales de telecomunicaciones",
+    "desc-event": "Nuestra participación en conferencias y encuentros internacionales refleja el compromiso de AlkaIP con la innovación, la creación de alianzas estratégicas y el crecimiento en el mercado global.",
+    "card": {
+      "vr-subt-0": "Capacity Middle East – Dubai",
+      "vr-subt-1": "Americas Wholesale Congress – Miami",
+      "vr-subt-2": "International Telecoms Week – Washington DC",
+      "vr-subt-3": "Carrier Community Meeting – Berlin",
+      "vr-subt-4": "International Telecoms Week – Africa",
+      "vr-subt-5": "World Wholesale Congress – Madrid",
+      "vr-subt-6": "Latin America Wholesale Congress – Buenos Aires",
+      "vr-subt-7": "ITW Asia – Singapore",
+      "vr-title-0": "9–12 de febrero",
+      "vr-title-1": "18–19 de marzo",
+      "vr-title-2": "19–21 de mayo",
+      "vr-title-3": "15–18 de junio",
+      "vr-title-4": "8–12 de septiembre",
+      "vr-title-5": "16–18 de septiembre",
+      "vr-title-6": "18–20 de noviembre",
+      "vr-title-7": "3–4 de diciembre"
+    },
+    "card-videos": {
+      "video-0": "/images/dubai.jpg",
+      "video-1": "/images/miami.jpg",
+      "video-2": "/images/washington.png",
+      "video-3": "/images/berlin.png",
+      "video-4": "/images/africa.png",
+      "video-5": "/images/madrid.jpg",
+      "video-6": "/images/buenosaires.jpg",
+      "video-7": "/images/singapour.jpg"
+    }
+  },
+  "map-section": {
+    "subtitle-map": "En AlkaIP Telecom",
+    "title-map": "Creemos que la comunicación no debería ser complicada.",
+    "map-title": "Red global",
+    "map-sub": "Conéctese con clientes en más de 120 países y territorios a través de nuestra red global de voz y SMS."
+  },
+  "footer": {
+    "join-us": "Únete a nuestra red en LinkedIn",
+    "send-footer": "Tiene alguna pregunta, póngase en contacto con nosotros info@alkaip.com",
+    "reserved": "©2025 AlkaIP Telecom, S.A.S. Todos los derechos reservados. AlkaIP y su logotipo son marcas registradas o marcas comerciales de AlkaIP en los Estados Unidos y otros lugares.",
+    "btn-back": "Volver al inicio"
+  },
+  "support-demo": {
+    "title-support": "Asistencia especializada",
+    "subt-support": "Disponemos de un equipo de ingenieros operativos en tiempo real, preparados para asistir ante cualquier consulta o incidencia en cualquier momento del día. Su capacidad de respuesta continua garantiza soporte oportuno y soluciones confiables, asegurando la continuidad y eficiencia de tus operaciones.",
+    "other-info": "Dirección: 2200 N Commerce Pkwy. Suite 200. Weston, FL 33326, EE. UU. - Teléfono: +1 (954) 372-0969"
+  },
+  "about-section": {
+    "titles": {
+      "title-about-2": "Misión",
+      "title-about-1": "Nuestras fortalezas",
+      "title-about-0": "¿Por qué elegirnos?"
+    },
+    "descriptions": {
+      "desc-about-2": "Conectar el mundo con una infraestructura de voz y mensajería fiable, transparente y escalable.",
+      "desc-about-1": "Red global de nivel 1, facturación transparente, tiempo de actividad del 99,999 %, infraestructura escalable, asistencia técnica especializada 24/7.",
+      "desc-about-0": "AlkaIP Telecom es un operador internacional especializado en proporcionar terminación de voz y SMS de calidad para los mercados mayorista y minorista desde 2012. Nuestros clientes van desde pequeñas tiendas de llamadas y centros de llamadas hasta operadores de primer nivel y PTT. Con varios años de experiencia combinada en el sector, nos enorgullecemos de ofrecer servicios de calidad a precios competitivos."
+    }
+  }
+}
